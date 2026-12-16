@@ -8,7 +8,7 @@ Based in Alicante, Spain.
 
 ## Things I'm tinkering with
 
-**[Artiflow](https://github.com/guidobuilds/artiflow)**: self-hosted library for the HTML artifacts and Markdown docs agents publish over MCP. Alpha.
+**[Artiflow](https://github.com/guidobuilds/artiflow)**: self-hosted library for the artifacts. Alpha.
 
 **[Runwire](https://github.com/guidobuilds/runwire)**: local, read-only explorer of coding-agent sessions, to see where tokens and time go. Early beta.
 
